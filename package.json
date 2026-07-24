@@ -1,0 +1,17 @@
+{
+  "name": "carbon-juris-agente",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agente de Posicionamento Jurídico — Carbon Juris",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pdfkit": "^0.19.1",
+    "pg": "^8.22.0"
+  }
+}
